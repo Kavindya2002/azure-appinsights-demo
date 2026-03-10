@@ -1,0 +1,42 @@
+[
+  {
+    "ContainingType": "AzureAppInsightsDemo.Controllers.TestController",
+    "Method": "CustomError",
+    "RelativePath": "api/test/custom-error",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AzureAppInsightsDemo.Controllers.TestController",
+    "Method": "DivideByZeroError",
+    "RelativePath": "api/test/divide-error",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AzureAppInsightsDemo.Controllers.TestController",
+    "Method": "InvalidOperationError",
+    "RelativePath": "api/test/invalid-error",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AzureAppInsightsDemo.Controllers.TestController",
+    "Method": "NullReferenceError",
+    "RelativePath": "api/test/null-error",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]
