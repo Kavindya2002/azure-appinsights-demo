@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AzureAppInsightsDemo")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2319b21355e5db2b529252677ae34f5a3f3bb9ed")]
 [assembly: System.Reflection.AssemblyProductAttribute("AzureAppInsightsDemo")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AzureAppInsightsDemo")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

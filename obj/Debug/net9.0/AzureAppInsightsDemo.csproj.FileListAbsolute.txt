@@ -113,3 +113,4 @@ C:\Azure\Application Insights\AzureAppInsightsDemo\bin\Debug\net9.0\System.Diagn
 C:\Azure\Application Insights\AzureAppInsightsDemo\bin\Debug\net9.0\System.Memory.Data.dll
 C:\Azure\Application Insights\AzureAppInsightsDemo\obj\Debug\net9.0\AzureAppInsightsDemo.csproj.AssemblyReference.cache
 C:\Azure\Application Insights\AzureAppInsightsDemo\obj\Debug\net9.0\AzureApp.24BDE568.Up2Date
+C:\Azure\Application Insights\AzureAppInsightsDemo\obj\Debug\net9.0\AzureAppInsightsDemo.sourcelink.json

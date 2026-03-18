@@ -1,38 +1,44 @@
+using Microsoft.ApplicationInsights;
 using Microsoft.AspNetCore.Mvc;
 
 namespace AzureAppInsightsDemo.Controllers
 {
     [ApiController]
-    [Route("api/test")]
+    [Route("api/[controller]")]
     public class TestController : ControllerBase
     {
-        [HttpGet("null-error")]
-        public IActionResult NullReferenceError()
+        private readonly TelemetryClient _telemetryClient;
+
+        public TestController(TelemetryClient telemetryClient)
         {
-            string value = null;
-            int length = value.Length;   // NullReferenceException
-            return Ok();
+            _telemetryClient = telemetryClient;
         }
 
-        [HttpGet("divide-error")]
-        public IActionResult DivideByZeroError()
+        [HttpGet("login")]
+        public IActionResult Login()
         {
-            int x = 10;
-            int y = 0;
-            int result = x / y;   // DivideByZeroException
-            return Ok();
-        }
+            try
+            {
+                var properties = new Dictionary<string, string>
+                {
+                    { "UserId", "12345" },
+                    { "Feature", "Login" }
+                };
 
-        [HttpGet("invalid-error")]
-        public IActionResult InvalidOperationError()
-        {
-            throw new InvalidOperationException("Invalid operation occurred");
-        }
+                _telemetryClient.TrackEvent("UserLoggedIn", properties);
 
-        [HttpGet("custom-error")]
-        public IActionResult CustomError()
-        {
-            throw new Exception("This is a custom exception");
+                // Runtime error
+                int number = 0;
+                int x = 10 / number;
+
+                return Ok("User login event logged!");
+            }
+            catch (Exception ex)
+            {
+                _telemetryClient.TrackException(ex);
+
+                return StatusCode(500, "An error occurred");
+            }
         }
     }
 }
